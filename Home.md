@@ -1,0 +1,1 @@
+Database project using gui and shopping cart based on php of use framework Laravel and Oracle19c.
