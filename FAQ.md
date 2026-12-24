@@ -4,7 +4,7 @@
 
 `backend-clear-laravel/` if you have MySQL; it is also what Docker and the deploy workflow use. `backend/` needs an Oracle database and the PHP OCI8 extension. `frontend/` is only a static prototype.
 
-### The README says DB_SERVICE_NAME. Does the Oracle variant read it?
+### Does the Oracle variant read DB_SERVICE_NAME?
 
 No. In `backend/config/database.php` the `service_name` line is commented out. The connection uses `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD` and `DB_SID`, and `DB_TNS` falls back to a TNS string for `localhost:1521` with SID `orcle`. Set `DB_TNS` or `DB_SID` to match your instance.
 
