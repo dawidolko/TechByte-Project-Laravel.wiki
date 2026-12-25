@@ -64,6 +64,8 @@ erDiagram
     CUSTOMERS ||--o{ NEWSLETTER : subscribes
 ```
 
+![Entity relationship diagram of the store with products, orders, customers and the related tables](https://raw.githubusercontent.com/dawidolko/TechByte-Project-Laravel/main/entity-relationship-diagram/ERD%20diagram.png)
+
 ## Request flow
 
 ```mermaid

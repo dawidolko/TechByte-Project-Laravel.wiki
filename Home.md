@@ -1,5 +1,7 @@
 # TechByte
 
+![TechByte: a picture of the project above a band with its logo, its name and techbyte.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/TechByte-Project-Laravel/images/banner.jpg)
+
 TechByte is an online computer store built with Laravel: computers, laptops and components with a basket, favourites, opinions, complaints and a newsletter. Customers and employees sign in through two separate guards (`auth:customer` and `auth:employee`), each with its own area.
 
 The repository holds two variants of the same application. `backend/` runs on **Oracle 19c** through `yajra/laravel-oci8`, with schema and PL/SQL procedures, functions and packages in `plsql-oracle19c/`. `backend-clear-laravel/` is the same app on **MySQL**, and this is the variant the production stack runs. `frontend/` is a static HTML/CSS/JS prototype of the shop.
@@ -20,6 +22,10 @@ Co-authors: Dawid Olko and Piotr Smoła (named in the [LICENSE](https://github.c
 - Employee area: orders and order status, products (add, edit, delete), customers, complaints, yearly order data (`/api/orders/{year}`)
 - Oracle variant: PL/SQL procedures, functions and packages in `plsql-oracle19c/procedures.sql`, plus PHP workers that read Oracle AQ queues (`backend/scripts/`)
 - An accessibility panel on every page (text size, contrast, font, motion)
+
+![Laptops listing on the live site](https://raw.githubusercontent.com/dawidolko/TechByte-Project-Laravel/main/docs/readme/laptops.webp)
+
+![Page of a desktop computer with its photo gallery](https://raw.githubusercontent.com/dawidolko/TechByte-Project-Laravel/main/docs/readme/product.webp)
 
 ## Tech stack
 
